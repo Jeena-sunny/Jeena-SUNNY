@@ -1,0 +1,80 @@
+:root {
+            --primary-color: #6366f1;
+            --secondary-color: #8b5cf6;
+            --accent-color: #06b6d4;
+            --dark-bg: #0f172a;
+            --card-bg: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            --gradient-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            height: 100vh;
+            background-color: var(--dark-bg);
+        }
+       .dark-bg{
+        background-color: var(--dark-bg);
+       }
+.nav-item>a
+        {
+ color: var(--text-secondary);
+ transition:transform 0.5s ease-in;
+        }
+        .gradient{
+            color: var(--secondary-color);
+        }
+        .nav-item>a:hover{
+            color: var(--text-primary);
+            transform:translateY(-6px)
+        }
+        .main-head{
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero{
+            color: var(--text-secondary);
+        }
+        .btn-work{
+            background-color: var(--secondary-color);
+        }
+        .btn-work:hover{
+            color: #f8fafc;
+            background-color: var(--secondary-color);
+        box-shadow:4px 5px 25px white;
+        }
+        .secondaary-text{
+            background-color: var(-card-bgyyy);
+        }
+        .card{
+            
+            border: 1px solid var(--dark-bg);
+            color: white;
+            background-color: var(--card-bg);
+            transition: transform 0.5s ease-in;
+        }
+        .card:hover{
+            transform: translateY(-8px);
+        }
+        .box1{
+           width: 30%; 
+           color: white;
+           transition: transform 0.5s ease-in;
+            background-color: var(--card-bg);
+        }
+        .box:hover{
+              transform: translateY(-8px);
+        }
+.met>meter{
+  border-radius: 50%;
+   width: 75%;
+  height: 10px;             /* controls thickness */
+     appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+   
+}
+
+       
